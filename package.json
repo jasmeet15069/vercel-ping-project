@@ -1,0 +1,20 @@
+{
+  "name": "vercel-ping-project",
+  "version": "1.0.0",
+  "description": "A Vercel project that pings a specified URL using a serverless function.",
+  "main": "api/ping.ts",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vercel build",
+    "start": "vercel start"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": "14.x"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
